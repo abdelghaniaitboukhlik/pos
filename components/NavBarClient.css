@@ -1,0 +1,228 @@
+/* NavBarClient.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar-client {
+  position: fixed;
+  top: 0;
+  left: 0;           /* ← AJOUTER */
+  right: 0;          /* ← AJOUTER */
+  width: 100%;
+  z-index: 1000;
+  background: linear-gradient(135deg, #78350f 0%, #92400e 100%);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.navbar-container {
+  max-width: 1280px;
+  height: 80px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo img {
+  transition: transform 0.3s ease;
+}
+
+.logo:hover img {
+  transform: rotate(10deg) scale(1.05);
+}
+
+.logo-text {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 2px;
+  transition: color 0.3s ease;
+}
+
+.logo:hover .logo-text {
+  color: #fbbf24;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;          /* ← AJOUTER */
+  padding: 0;         /* ← AJOUTER */
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.5rem 0;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.nav-links a:hover {
+  color: white;
+}
+
+/* Underline animation */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #fbbf24;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Badge panier */
+.cart-badge {
+  background-color: #fbbf24;
+  color: #78350f;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-left: 5px;
+  display: inline-block;
+}
+
+/* Scroll effect */
+.header-scrolled {
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.header-scrolled .navbar-container {
+  height: 75px;
+}
+
+.header-scrolled .logo-text {
+  color: #78350f;
+}
+
+.header-scrolled .nav-links a {
+  color: #374151;
+}
+
+.header-scrolled .nav-links a:hover {
+  color: #d97706;
+}
+
+.header-scrolled .cart-badge {
+  background-color: #e67e22;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar-container {
+    padding: 0 1rem;
+  }
+
+  .logo-text {
+    font-size: 1.2rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+}
+
+/* Spacer pour éviter que le contenu soit caché sous la navbar fixe */
+.navbar-spacer {
+  height: 90px;
+}
+/* =========================
+   STYLES POUR CLIENT CONNECTÉ
+========================= */
+
+.client-name {
+  color: #fbbf24;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.logout-btn {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.5rem 0;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.logout-btn:hover {
+  color: #fbbf24;
+}
+
+/* Version scrolled (fond blanc) */
+.header-scrolled .client-name {
+  color: #d97706;
+}
+
+.header-scrolled .logout-btn {
+  color: #374151;
+}
+
+.header-scrolled .logout-btn:hover {
+  color: #d97706;
+}
+
+/* Ajustement pour le lien "Mes commandes" */
+.nav-links a:active {
+  transform: scale(0.98);
+}
+
+/* Responsive pour les nouveaux éléments */
+@media (max-width: 768px) {
+  .client-name {
+    font-size: 0.8rem;
+  }
+  
+  .logout-btn {
+    font-size: 0.8rem;
+  }
+}

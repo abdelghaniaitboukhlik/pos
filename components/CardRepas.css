@@ -1,0 +1,67 @@
+.card-repas {
+  width: 320px;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.card-repas:hover {
+  transform: scale(1.03);
+}
+
+.card-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-categorie {
+  background: #fff1e6;
+  color: orange;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.card-title {
+  margin-top: 15px;
+  color: #5C3A21;
+  font-size: 28px;
+}
+
+.card-description {
+  margin-top: 10px;
+  color: #666;
+}
+
+.card-footer {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-prix {
+  color: orange;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.card-button {
+  background: orange;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.card-button:hover {
+  background: #e67300;
+}

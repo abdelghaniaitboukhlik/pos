@@ -1,0 +1,78 @@
+.menu-page {
+  display: flex;
+  gap: 30px;
+
+  padding: 140px 40px 60px;
+
+  min-height: 100vh;
+}
+
+/* PANEL GAUCHE */
+
+.menu-sidebar {
+  width: 250px;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+  height: fit-content;
+
+  position: sticky;
+  top: 120px;
+}
+
+.menu-sidebar h2 {
+  color: #5C3A21;
+
+  margin-bottom: 25px;
+}
+
+.menu-sidebar button {
+  width: 100%;
+
+  padding: 14px;
+
+  margin-bottom: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #fff1e6;
+
+  color: #5C3A21;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.menu-sidebar button:hover {
+  background: orange;
+
+  color: white;
+}
+
+/* REPAS */
+
+.menu-container {
+  flex: 1;
+
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(320px, 320px)
+  );
+
+  justify-content: center;
+
+  gap: 35px;
+}

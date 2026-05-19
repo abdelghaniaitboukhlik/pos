@@ -1,0 +1,305 @@
+/* app/livreur/mes-livraisons/mesLivraisons.css */
+
+.mes-livraisons-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.mes-livraisons-container h1 {
+  font-size: 1.8rem;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+
+.mes-livraisons-container > p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.livraisons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.livraison-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.livraison-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.livraison-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.livraison-id {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.livraison-statut {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.statut-attente {
+  background: #fff3e0;
+  color: #e67e22;
+}
+
+.statut-cours {
+  background: #e3f2fd;
+  color: #3498db;
+}
+
+.statut-livree {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.livraison-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.info-item label {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.info-item span {
+  font-size: 14px;
+  color: #333;
+}
+
+.livraison-actions {
+  text-align: right;
+}
+
+.btn-view {
+  display: inline-block;
+  background: #e67e22;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.btn-view:hover {
+  background: #d35400;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 16px;
+}
+
+.empty-state p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .livraison-info {
+    grid-template-columns: 1fr;
+  }
+  
+  .livraison-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}
+/* ==================== LIVREUR LAYOUT ==================== */
+
+.livreur-layout {
+  min-height: 100vh;
+  background: #f5f6fa;
+}
+
+/* Navbar Livreur */
+.livreur-navbar {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 0 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.livreur-nav-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+/* Logo */
+.livreur-logo {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.livreur-logo:hover {
+  color: #fbbf24;
+}
+
+/* Navigation links */
+.livreur-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.livreur-nav-links a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-size: 1rem;
+  transition: all 0.3s;
+  padding: 8px 0;
+  position: relative;
+}
+
+.livreur-nav-links a:hover {
+  color: #fbbf24;
+}
+
+.livreur-nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #fbbf24;
+  transition: width 0.3s;
+}
+
+.livreur-nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Nom du livreur */
+.livreur-name {
+  color: #fbbf24;
+  font-weight: 500;
+  font-size: 0.95rem;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-left: 10px;
+}
+
+/* Bouton déconnexion */
+.livreur-logout {
+  background: rgba(231, 76, 60, 0.15);
+  border: 1px solid rgba(231, 76, 60, 0.5);
+  color: #ff6b6b;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.livreur-logout:hover {
+  background: #e74c3c;
+  color: white;
+  border-color: #e74c3c;
+  transform: translateY(-2px);
+}
+
+.livreur-logout:active {
+  transform: translateY(0);
+}
+
+/* Contenu principal */
+.livreur-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .livreur-navbar {
+    padding: 0 15px;
+  }
+  
+  .livreur-nav-container {
+    height: 60px;
+  }
+  
+  .livreur-nav-links {
+    gap: 12px;
+  }
+  
+  .livreur-nav-links a {
+    font-size: 0.85rem;
+  }
+  
+  .livreur-name {
+    font-size: 0.8rem;
+    padding: 4px 10px;
+  }
+  
+  .livreur-logout {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+  
+  .livreur-content {
+    padding: 20px 15px;
+  }
+}
+
+@media (max-width: 580px) {
+  .livreur-nav-links {
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  
+  .livreur-name {
+    display: none; /* Cache le nom sur très petit écran */
+  }
+}

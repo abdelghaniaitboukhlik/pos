@@ -1,0 +1,173 @@
+/* =========================
+   MES COMMANDES - SAVORA
+========================= */
+
+.mes-commandes-container {
+  min-height: 100vh;
+  background: #fdf8f3;
+  padding: 50px 20px;
+}
+
+/* TITLE */
+
+.mes-commandes-container h1 {
+  text-align: center;
+  font-size: 42px;
+  color: #78350f;
+  margin-bottom: 40px;
+}
+
+/* EMPTY STATE */
+
+.empty-state {
+  background: white;
+  max-width: 500px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.empty-state p {
+  font-size: 22px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* COMMANDES LIST */
+
+.commandes-list {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* CARD */
+
+.commande-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.commande-card:hover {
+  transform: translateY(-4px);
+}
+
+/* HEADER */
+
+.commande-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.commande-header span:first-child {
+  font-size: 24px;
+  font-weight: bold;
+  color: #5c3a21;
+}
+
+/* STATUS */
+
+.commande-statut {
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* En attente */
+
+.statut-attente {
+  background: #fff3cd;
+  color: #856404;
+}
+
+/* En cours */
+
+.statut-cours {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+/* Livrée */
+
+.statut-livree {
+  background: #d4edda;
+  color: #155724;
+}
+
+/* INFOS */
+
+.commande-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  color: #555;
+  font-size: 17px;
+}
+
+/* BUTTON */
+
+.btn-primary,
+.btn-view {
+  display: inline-block;
+  text-decoration: none;
+  background: linear-gradient(135deg, #ff7a00, #e66d00);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-primary:hover,
+.btn-view:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #ff8c1a, #cc5f00);
+}
+
+/* LOADING */
+
+.loading {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  color: #78350f;
+  background: #fdf8f3;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .mes-commandes-container h1 {
+    font-size: 32px;
+  }
+
+  .commande-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .commande-info {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn-view {
+    width: 100%;
+    text-align: center;
+  }
+
+}
